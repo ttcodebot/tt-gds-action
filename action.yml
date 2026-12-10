@@ -50,7 +50,7 @@ runs:
 
         # PDK-specific overrides
         if [ -z "$LIBRELANE_VERSION" ]; then
-          if [ "$PDK" == "ihp-sg13cmos5l" ]; then
+          if [ "$PDK" == "ihp-sg13cmos5l" ] || [ "$PDK" == "sky130A" ] || [ "$PDK" == "gf180mcuD" ]; then
             # sg13cmos5l needs Magic >= 8.3.657 and ciel >= 3, both introduced in LibreLane 3.1
             LIBRELANE_VERSION="3.1.0rc1"
           else
